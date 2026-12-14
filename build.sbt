@@ -27,7 +27,7 @@ val scalatestPlus  = "org.scalatestplus" %% "scalacheck-1-19" % "3.2.20.0" % Tes
 val catsScala3test = "com.ironcorelabs"  %% "cats-scalatest"  % "4.1.0"    % Test
 
 // ZIO dependencies
-val zioVersion          = "2.1.27"
+val zioVersion          = "2.1.28"
 val zioHttpVersion      = "3.12.0"
 val zioTelemetryVersion = "4.0.0-RC15"
 val zio                 = "dev.zio" %% "zio"               % zioVersion
