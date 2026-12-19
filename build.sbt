@@ -28,7 +28,7 @@ val catsScala3test = "com.ironcorelabs"  %% "cats-scalatest"  % "4.1.0"    % Tes
 
 // ZIO dependencies
 val zioVersion          = "2.1.27"
-val zioHttpVersion      = "3.12.0"
+val zioHttpVersion      = "3.12.1"
 val zioTelemetryVersion = "4.0.0-RC15"
 val zio                 = "dev.zio" %% "zio"               % zioVersion
 val zioHttp             = "dev.zio" %% "zio-http"          % zioHttpVersion
